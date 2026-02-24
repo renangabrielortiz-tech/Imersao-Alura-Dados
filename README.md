@@ -1,2 +1,2 @@
 # Imersao-Alura-Dados
-projeto de dashboard em python
+Projeto de análise e visualização de dados utilizando Python (Pandas e Matplotlib), desenvolvido durante imersão em dados.
